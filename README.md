@@ -1,5 +1,4 @@
 # TÀI LIỆU HƯỚNG DẪN SỬ DỤNG PHẦN MỀM QUẢN LÝ SPA & SALON
-*(Bản dành cho người sử dụng: Giao diện trực quan, không dùng từ ngữ chuyên môn máy tính)*
 
 Chào mừng bạn đến với ứng dụng Quản lý Spa. Tài liệu này sẽ hướng dẫn bạn các nghiệp vụ hằng ngày một cách chi tiết và dễ hiểu nhất.
 
