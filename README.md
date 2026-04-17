@@ -1,72 +1,66 @@
-# TÀI LIỆU HƯỚNG DẪN SỬ DỤNG PHẦN MỀM QUẢN LÝ SPA & BÁN HÀNG
+# TÀI LIỆU HƯỚNG DẪN SỬ DỤNG PHẦN MỀM QUẢN LÝ SPA & SALON
+*(Bản dành cho người sử dụng: Giao diện trực quan, không dùng từ ngữ chuyên môn máy tính)*
 
-Phần mềm được thiết kế tối ưu hệ sinh thái dành cho các cửa hàng Spa, Clinic và Salon. Tài liệu này sẽ hướng dẫn bạn các thao tác vận hành nghiệp vụ trên phần mềm.
-
----
-
-## 1. Trung Tâm Điều Hành (Dashboard)
-Màn hình đầu tiên sau khi đăng nhập là Dashboard - nơi giúp quản lý tổng quát toàn bộ tình hình kinh doanh trong nháy mắt.
-
-- **Chỉ số Tóm tắt:** Theo dõi nhanh Doanh thu, Công nợ, Số lượng Hóa đơn, và Dòng tiền (Thu/Chi ròng).
-- **Phân tích Doanh thu:** Cung cấp biểu đồ trực quan biến động doanh thu theo: Ngày, Tuần, Tháng.
-- **Top Hàng hóa/Dịch vụ:** Hiển thị 10 mặt hàng hoặc dịch vụ bán chạy nhất kèm tag phân loại màu sắc (Xanh: Hàng hóa, Tím: Dịch vụ) để biết chủ lực kinh doanh hiện tại là gì.
-- **Hiệu suất Nhân sự:** Xếp hạng doanh số do từng nhân viên tạo ra.
-- **Cảnh báo Tồn kho:** Hệ thống sẽ liên tục quét các kho (Đặc biệt là Kho Tổng). Những vật tư có mức tồn chạm ngưỡng tối thiểu (min_stock) sẽ bị báo cờ đỏ lên bảng.
-- **Bộ lọc đa năng (Cho Admin):** Nếu bạn là Admin, có thể tinh chỉnh góc nhìn toàn hệ thống thông qua Menu chọn riêng rẽ xem theo góc độ từng Chi Nhánh.
+Chào mừng bạn đến với ứng dụng Quản lý Spa. Tài liệu này sẽ hướng dẫn bạn các nghiệp vụ hằng ngày một cách chi tiết và dễ hiểu nhất.
 
 ---
 
-## 2. Quản Lý Bán Hàng Dịch Vụ - Thu Ngân Tại Quầy (POS)
-> **Cách mở:** Bấm vào Màn hình Thu Ngân (Sales POS) từ Menu hoặc nhấn phím tắt Hóa Đơn Mới.
+## 🌻 1. DÀNH CHO LỄ TÂN / THU NGÂN
 
-Quy trình lên đơn bán hàng được tự động hóa tại module này:
-1. **Chọn Khách hàng:** Gõ Tên hoặc SĐT để tìm khách cũ. Nếu là khách chưa có hồ sơ, bạn có thể tạo nhanh hoặc để trống (Hệ thống tính là Khách Lẻ).
-2. **Chọn Dịch Vụ / Hàng hóa:** 
-   - Tab "Dịch vụ" liệt kê các loại thủ thuật Spa, Chăm sóc da (Không giới hạn Tồn kho - mua bao nhiêu cũng được).
-   - Tab "Bán lẻ" sẽ bán các Vật lý, Mỹ phẩm về tay khách hàng (Bị kiểm soát Tồn Kho gắt gao - nếu Hết hàng sẽ chặn bổ sung).
-   - *Lưu ý: Để tìm kiếm nhanh, hãy gõ từ khóa vào thanh Tìm kiếm (Hệ thống chống trôi giật nhờ tự động delay 400ms chờ gõ).*
-3. **Thanh toán & Chiết khấu:**
-   - Hệ thống tự động trừ % theo **Hạng Thành Viên** của khách hàng hiện tại (Đồng vàng, Bạch kim,...).
-   - **Tích điểm hoặc Dùng điểm:** Quy đổi mặc định là 30 điểm = 100,000 Đồng.
-   - **Dùng Ví trả trước:** Nếu khách có gói tài khoản trả trước, có thể chọn thanh toán bằng thẻ trả trước.
-   - Khi có thối lại bằng tiền mặt, hệ thống tự động đo chênh lệch khoản nợ/thôi lại để cân đối tài khoản Thu Chi.
-4. **In Chốt Khách:** Bấm nút HOÀN TẤT, máy sẽ hiện ra bản tóm tắt thu chi. Bấm "In Hóa Đơn" là máy in Bill nhiệt cắt giấy cho ra Hóa Đơn.
+### A. Làm thế nào để bán hàng/dịch vụ cho khách?
+1. Từ cột menu bên trái, nhấn vào **Giao dịch (POS)**.
+2. Ở phần thông tin Khách hàng (bên trái): 
+   - Nhập Tên hoặc Số điện thoại để tìm khách cũ.
+   - Nếu là khách vãng lai, lười đọc số điện thoại thì bạn cứ **để trống**.
+3. Ở khung giữa màn hình, tìm và nhấn vào **Sản phẩm / Dịch vụ** mà khách muốn làm. 
+   - Có thể dùng thanh tìm kiếm hoặc bấm qua lại giữa 2 thẻ "Bán lẻ" (bán mỹ phẩm mang về) hay "Dịch vụ" (làm mặt, gội đầu,...).
+   - Sản phẩm được chọn sẽ tự động nhảy vào hóa đơn tạm tính ở góc phải.
+4. **Thanh toán:**
+   - Hệ thống tự động giảm giá luôn nếu khách hàng này đang có thẻ VIP / Khách quen.
+   - Nếu khách muốn đổi điểm tích lũy lấy tiền mặt, bạn nhập số điểm vào ô giảm giá (Hệ thống mặc định quy tụ điểm 30 điểm = 100k).
+   - Nhập "Tiền khách đưa", hệ thống sẽ tự tính số tiền cần thối lại.
+5. Kiểm tra hóa đơn, sau đó bấm nút màu xanh **HOÀN TẤT BÁN HÀNG**. 
+6. Một cửa sổ hiện lên, nhấn nút **In Hóa Đơn** để in bill giao cho khách.
 
----
-
-## 3. Lịch Sử Hóa Đơn (Sales Invoices)
-Màn hình này để quản lý tình trạng các đơn hàng đã xuất. Đôi lúc thu ngân lên nhầm đơn, tính sai điểm, bạn hãy vào Menu: Quản lý Hóa Đơn Bán.
-
-- **Xem lại:** Xem đầy đủ lượng điểm dư, tài khoản nợ, nhân viên làm kĩ thuật.
-- **Hủy Hóa Đơn Khẩn Cấp:** Nếu ấn Hủy hóa đơn, hệ thống sẽ thực hiện luồng "Hồi Trạng Thái" 100% (Rollback):
-  - Số lượng hàng hóa đã bán (Hàng bán lẻ, Không phải dịch vụ) sẽ được cộng lại về kho bằng 1 phiếu Nhập Trả (Sale Return).
-  - Điểm của khách hàng bị trừ do quy đổi sẽ được back lại account. Tiền đã xài từ tài khoản Trả trước vào hóa đơn cũng được hoàn kim ngược lai.
-  - Tổng Chi Tiêu khách hàng (Để lên hạng tự động) sẽ bị trừ.
-
----
-
-## 4. Quản Lý Khách Hàng (Customer CRM)
-Quản trị vòng đời khách hàng từ vãng lai sang thân thiết:
-- **Tự động Thăng hạng (Cron Job):** Hệ thống có cơ chế kiểm duyệt chạy ngầm tự động mỗi ngày. Nếu Doanh số mua hàng tịnh tiến trong suốt 365 ngày vượt ngưỡng của thẻ Platinum hay VIP. Hồ sơ của họ sẽ tự động được gán quyền lợi VIP mà không cần ai nhúng tay vào.
-- **Lọc Khách Lười:** Tính năng thiết lập tìm kiếm bằng lịch: Khách hàng nào có "Chi tiêu Tối thiểu 500k" rơi đoạn từ "năm ngoái" đến "Bây giờ" => Lập danh sách gửi tin nhắn.
-- **Quản trị Tình Trạng Thẻ Điểm:** Tự chỉnh thủ công tăng giảm điểm để đền bù lỗi trải nghiệm. Bất kì thao tác nào đều bị lưu lại nhật ký Audit để chống trộm.
+### B. Nếu tính nhầm, làm sao để hủy hóa đơn?
+1. Từ cột menu, nhấn vào **Hóa đơn Bán hàng** (Sales Invoices).
+2. Danh sách tất cả hóa đơn hiện ra, tìm tới hóa đơn bị lập sai. (Có thể gõ mã đơn vào ô tìm kiếm).
+3. Bấm vào chữ **Hủy** (biểu tượng cấm) ở cuối hàng để xóa hóa đơn đỏ.
+4. Chọn OK. Ngay lập tức phần mềm sẽ tự "sát trùng" các số liệu:
+   - Tuýp mỹ phẩm hoặc các lọ hóa chất lỡ trừ kho sẽ được trả lại vào kho cũ.
+   - Tiền nợ của vị khách lúc nhảy số sai sẽ mất đi.
+   - Điểm đánh mất sẽ được trả về nguyên trạng.
 
 ---
 
-## 5. Quản Lý Kho Tiêu Hao & Vật Tư
-Hệ thống quản lý vật tư vận hành: Kho Tổng và Kho Nội Bộ (Tại cửa hàng).
+## 🏢 2. DÀNH CHO QUẢN LÝ / CHỦ SPA
 
-- Khi tạo danh mục Sản phẩm/Dịch vụ thiết yếu, hãy phân chia rạch ròi bằng trường **"Loại" (Product Type)**:
-  - Nếu là Cấp `Dịch vụ` (Service): Hệ thống POS cho phép lên đơn không giới hạn.
-  - Nếu là Đặc thù `Hàng Hóa` (Retail): Buộc phải còn ít nhất 1 Sản Phẩm ở kho.
-  - Nếu là Hàng `Tiêu hao nội bộ` (Professional / Serum làm da): Hệ thống không bắt mua trên ứng dụng POS, nhưng khi xuất Kho để nhân viên lấy làm dịch vụ, nó sẽ khấu hao vào tiền Vốn Doanh Tuyến để cuối tháng trừ vào Lợi Nhuận Gộp của công ty.
-  
+### A. Xem báo cáo kinh doanh tổng cục
+1. Đăng nhập vào phần mềm. Màn hình đầu tiên hiện ra luôn là **Trung tâm Điều hành (Dashboard)**.
+2. Để xem tình hình, bấm vào thanh **Thời gian** góc phải trên cùng (Ví dụ: Tuần này, Tháng này,...).
+3. Các thông số tiền bạc sẽ nhảy lên lập tức:
+   - **Doanh thu bán hàng:** Tổng số tiền kiếm được hiện tại.
+   - **Công nợ phải thu:** Số tiền mà khách hàng đang nợ mình chưa trả.
+4. Kéo màn hình nhẹ xuống dưới, bạn sẽ thấy cột thống kê **Nhân viên xuất sắc nhất** và **Dịch vụ được đặt nhiều nhất** để biết bên mình thế mạnh làm cái gì nhất.
+*Mẹo: Nếu bạn mở nhiều chi nhánh, bấm vào cái thanh chọn chi nhánh ở góc trên để soi cụ thể chỉ 1 Spa ở quận của bạn mong muốn.*
+
+### B. Quản lý rủi ro Hết hàng trong kho
+Hệ thống phân biệt rạch ròi 2 loại mặt hàng lúc bạn kinh doanh:
+- Nhóm "**Dịch vụ**": Bạn tha hồ bán tới vô tận, hệ thống không đòi trừ chai lọ nào.
+- Nhóm "**Hàng hóa**": (ví dụ Sữa rửa mặt trị mụn, Serum), Hệ thống buộc phải trừ kho lúc bán. Nếu trong kho đã bằng 0, lễ tân không thể nào bán khống được!
+
+> 🚨 Cảnh báo thông minh: Khi số lượng một chiếc Sữa rửa mặt trong kho vơi đi sắp cạn. Trên màn hình trang chủ của Chủ Spa sẽ hiện Cờ Đỏ thông báo "Cảnh báo Vật Tư" để bạn nhấc máy lên gọi mối đặt thêm hàng.
+
+### C. Khách hàng thân thiết lên VIP bằng cách nào?
+- Bạn không cần đau đầu kiểm tra hóa đơn tính nhẩm. **Phần mềm sẽ tự hoạt động ban đêm!** 
+- Khi 12h đêm trôi qua, nếu ngày hôm nay khách A lỡ tiêu đủ mốc 50 triệu và trở thành kim cương, phần mềm sẽ tự đưa thẻ của vị khách này lên Kim Cương. 
+- Sáng ngày mai nếu vị khách đó tới tiệm, lễ tân đọc số điện thoại sẽ tự động nhảy qua hưởng chiết khấu ưu đãi của người giàu mà không cần ai nhớ hộ.
+
 ---
 
-## 6. Sơ đồ Phân Quyền (Roles & Users)
-
-Bạn không cấp "từng quyền lắt nhắt" cho người dùng, hãy nhóm lên Role:
-1. Bấm Quản lý Role: Tạo ví dụ Role "Kế Toán", tick check vào "Quản lý Khách Hàng", "Xem Tài Khoản Doanh Thu".
-2. Hệ thống xác thực quyền này Caching RAM lưu tạm 60 giây và mã hóa chứng khoán bảo mật, sẽ tự văng lỗi nếu Nhân viên làm Da cố nhảy link đăng nhập xem Doanh Số của giám đốc.
-3. Chỉ duy nhất `Admin` mới có thể lọc qua Chi Nhánh, Các chủ nhánh khác bị cô lập dữ liệu.
+## 🔒 3. THIẾT LẬP BẢO MẬT & PHÂN QUYỀN
+Quản lý tiền nong thì không muốn Lễ tân / Tạp vụ thấy. Bạn làm như sau:
+1. Vào mục **Quản lý Phân quyền (Roles)**.
+2. Tạo 1 nhóm chức vụ tên là "Nhân viên Lễ Tân". Trong bảng này danh sách quyền hạn rất dài, bạn chỉ tick vào ô "*Danh sách khách hàng*", "*Dùng POS*". Tuyệt đối **KHÔNG** tick vào ô "*Báo cáo tổng kết*".
+3. Gán loại thẻ "Nhân viên Lễ Tân" cho người mới vào. Từ lúc này, Lễ tân chỉ xài được máy tính xem đúng cửa sổ POS của mình, còn lại tất cả các cột bảng tài chính hay lãi suất đều tàng hình khỏi mắt nhân viên này.
 
